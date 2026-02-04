@@ -41,3 +41,17 @@ background-color:
     display: block;
     margin: 0 auto;
 }
+
+.project-link {
+    display: inline-block;
+    background: #e64c4c;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 8px;
+}
+.project-link:hover {
+    background: #c74343;
+}
