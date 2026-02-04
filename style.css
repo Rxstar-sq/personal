@@ -1,0 +1,43 @@
+header {
+background-color: #e64c4c;
+color: #fff;
+padding: 10px 0;
+}
+nav ul {
+list-style: none;
+display: flex;
+justify-content: center;
+padding: 10px 0;
+margin: 0;
+}
+nav li {
+margin: 0 20px;
+}
+nav a {
+text-decoration: none;
+color: #fff;
+}
+footer {
+font-family: Arial, sans-
+serif; margin: 0;
+padding: 0;
+max-width: 100%;text-align: center;
+padding: 10px;
+background-color:
+#f85e5e; color: #fff;
+}
+.profile-text{
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #e69436;
+}
+
+.project img,
+.projecter img {
+    max-width: 80%; 
+    width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
